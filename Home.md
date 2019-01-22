@@ -12,6 +12,6 @@
 * [Александр Кузьмин](https://github.com/21alexander21)
 * [Владимир Дзех](https://github.com/dzekh)
 
-Команда берет в работу задачи в соответствии [с приоритетами](https://github.com/skbkontur/retail-ui/wiki/Приоритеты-и-сроки-выполнения-задач-на-поддержке)
+Команда берет в работу задачи в соответствии [с приоритетами](https://github.com/skbkontur/retail-ui/wiki/Приоритеты-и-сроки)
 
 По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru) 
