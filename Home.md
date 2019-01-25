@@ -12,6 +12,10 @@
 * [Александр Кузьмин](https://github.com/21alexander21)
 * [Владимир Дзех](https://github.com/dzekh)
 
+По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru)
+
 Команда берет в работу задачи в соответствии [с приоритетами](https://github.com/skbkontur/retail-ui/wiki/Приоритеты-и-сроки)
 
-По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru) 
+Мы рады любой сторонней помощи. Не стесняйтесь писать в [issues](https://github.com/skbkontur/retail-ui/issues) баги и идеи для развития библиотеки.
+
+По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru)
