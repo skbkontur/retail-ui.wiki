@@ -10,7 +10,6 @@
 Библиотеку поддерживает команда состоящая из 3 разработчиков и дизайнера:
 * [Дмитрий Лазарев](https://github.com/wKich)
 * [Егор Погадаев](https://github.com/zhzz)
-* [Александр Кузьмин](https://github.com/21alexander21)
 * [Владимир Дзех](https://github.com/dzekh)
 
 По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru)
