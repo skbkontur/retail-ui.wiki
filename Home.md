@@ -13,10 +13,8 @@
 * [Максим Пахомов](https://github.com/lossir)
 * [Владимир Дзех](https://github.com/dzekh)
 
-Чтобы помочь проекту и предложить изменения или улучшения, почитайте [гайд для контрибьюторов](https://github.com/skbkontur/retail-ui/blob/master/contributing.md).
-
 По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru)
 
 Команда берет в работу задачи в соответствии [с приоритетами](https://github.com/skbkontur/retail-ui/wiki/Приоритеты-и-сроки)
 
-Мы рады любой сторонней помощи. Не стесняйтесь писать в [issues](https://github.com/skbkontur/retail-ui/issues) баги и идеи для развития библиотеки.
+Мы рады любой сторонней помощи. Не стесняйтесь писать в [issues](https://github.com/skbkontur/retail-ui/issues) баги и идеи для развития библиотеки. Чтобы начать помогать проекту, предлагать изменения и улучшения в код, почитайте [гайд для контрибьюторов](https://github.com/skbkontur/retail-ui/blob/master/contributing.md).
