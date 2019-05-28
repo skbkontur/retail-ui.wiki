@@ -10,7 +10,10 @@
 Библиотеку поддерживает команда состоящая из 3 разработчиков и дизайнера:
 * [Дмитрий Лазарев](https://github.com/wKich)
 * [Егор Погадаев](https://github.com/zhzz)
+* [Максим Пахомов](https://github.com/lossir)
 * [Владимир Дзех](https://github.com/dzekh)
+
+Чтобы помочь проекту и предложить изменения или улучшения, почитайте [гайд для контрибьюторов](https://github.com/skbkontur/retail-ui/blob/master/contributing.md).
 
 По любым вопросам можете писать им в личку или на адрес [guides@kontur.ru](mailto:guides@kontur.ru)
 
