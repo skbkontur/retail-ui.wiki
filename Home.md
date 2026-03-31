@@ -8,11 +8,10 @@
 ## Поддержка
 Библиотеку поддерживает команда Контура:
 
-* [Егор Погадаев](https://github.com/zhzz)
-* [Михаил Шатихин](https://github.com/mshatikhin)
 * [Александр Чабин](https://github.com/sashachabin)
-* [Максим Пахомов](https://github.com/lossir)
+* [Михаил Шатихин](https://github.com/mshatikhin)
 * [Роман Кнель](https://github.com/knel)
+* [Антон Холкин](https://github.com/hukopo)
 * [Виталий Карпов](https://github.com/samuraychik)
 * [Андрей Пушин](https://github.com/Andruwqa)
 * [Александр Кряжев](https://github.com/kryaazh)
