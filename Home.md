@@ -9,9 +9,8 @@
 
 * [Александр Чабин](https://github.com/sashachabin)
 * [Михаил Шатихин](https://github.com/mshatikhin)
-* [Роман Кнель](https://github.com/knel)
 * [Антон Холкин](https://github.com/hukopo)
-* [Виталий Карпов](https://github.com/samuraychik)
+* [Роман Кнель](https://github.com/knel)
 * [Андрей Пушин](https://github.com/Andruwqa)
 * [Александр Кряжев](https://github.com/kryaazh)
 
